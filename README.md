@@ -1,2 +1,2 @@
-web scraping cnn
+web scraping cnn EUA
 
